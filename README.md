@@ -5,7 +5,7 @@ Turns a written request into steps on the computer.
 <!-- demo:start -->
 [![Watch the demo of Screen Assistant](https://sreechakra180.github.io/project-videos/screen-automation/thumb.jpg)](https://sreechakra180.github.io/project-videos/screen-automation/)
 
-**[Watch the video](https://sreechakra180.github.io/project-videos/screen-automation/)** (2:54, AI voice) · **[MP4 file](https://sreechakra180.github.io/project-videos/screen-automation/video.mp4)** · [Architecture](./ARCHITECTURE.md) · [Narration script](./DEMO_SCRIPT.md)
+**[Watch the video](https://sreechakra180.github.io/project-videos/screen-automation/)** (2:54, AI voice) · [Google Drive](https://drive.google.com/file/d/1YHpIhY3T_ifwEM8_JC8ryWYras6GIcBK/view) · **[MP4 file](https://sreechakra180.github.io/project-videos/screen-automation/video.mp4)** · [Architecture](./ARCHITECTURE.md) · [Narration script](./DEMO_SCRIPT.md)
 
 **Status:** Demo mode - dry run without key
 <!-- demo:end -->
